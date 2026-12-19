@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- CIFER Vault tab icon: a key ring split into three parts (no single party holds the key), Seal on Carbon. -->
+  <rect width="64" height="64" rx="14" fill="#08090a"/>
+  <circle cx="32" cy="32" r="16.5" fill="none" stroke="#ff4a1c" stroke-width="9" stroke-dasharray="26.5 8.06" transform="rotate(-60 32 32)"/>
+</svg>

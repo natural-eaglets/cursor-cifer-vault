@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cifer-vault": {
+      "type": "http",
+      "url": "https://app.vault.cifer.network/mcp"
+    }
+  }
+}
